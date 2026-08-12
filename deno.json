@@ -1,0 +1,17 @@
+{
+    "name": "deno-bundle-import-defer",
+    "version": "1.0.0",
+    "exports": "./src/main.ts",
+    "tasks": {
+        "start": "deno run src/main.ts",
+        "check": "deno check src/main.ts",
+        "build": "deno compile --output dist/repro-bundled --bundle src/main.ts",
+        "build-without-bundle": "deno compile --output dist/repro-plain src/main.ts"
+    },
+    "fmt": {
+        "indentWidth": 4,
+        "lineWidth": 140,
+        "semiColons": true,
+        "singleQuote": true
+    }
+}
